@@ -1,2 +1,1 @@
-# GuardTimeX-Ultimate
-AI Powered Smart Attendance and Surveillance System with Face Recognition, Liveness Detection, Timetable Automation and Analytics.
+# Guard Time X Ultimate\n\nRun: streamlit run app.py\nThen: python run_surveillance.py\n\nFeatures: timetable automation, liveness anti-spoof, spoof logs, emotion/behavior heuristics.\n

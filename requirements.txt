@@ -1,0 +1,11 @@
+streamlit
+opencv-python
+face_recognition
+numpy
+pandas
+matplotlib
+plotly
+Pillow
+imutils
+pyttsx3
+mediapipe

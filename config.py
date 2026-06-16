@@ -1,0 +1,22 @@
+"""Guard Time X Ultimate - Config"""
+
+CAMERA_SOURCES = [
+    0,
+    # "rtsp://admin:password@192.168.1.10:554/stream1",
+]
+
+DB_NAME = "guardtimex.db"
+ENCODINGS_FILE = "data/face_encodings.pkl"
+
+MIN_ATTENDANCE_MINUTES = 30
+
+LOST_TIMEOUT_SECONDS = 15
+LIVENESS_TIMEOUT_SECONDS = 8
+LIVENESS_REQUIRED = True
+
+TIMETABLE_FILE = "timetable.csv"
+
+LOOK_AWAY_YAW_DEG = 25
+EYES_CLOSED_SECONDS_SLEEP = 6
+EXCESSIVE_MOVE_PX = 35
+ANALYTICS_WINDOW_SECONDS = 10
